@@ -1,6 +1,6 @@
 ### Hi, I'm Marla Karthikeyan
 
-I'm a full-stack software developer working with Java, Spring Boot, React and TypeScript. I'm a final-year Computer Science student at KL University, available for full-time software roles from 2027.
+I'm a full-stack software developer working with Java, Spring Boot, React and TypeScript. I'm graduating in 2027 with a B.Tech in Computer Science and Engineering from KL University, and I'm open to full-time software roles.
 
 **[View my portfolio](https://kkn1234-1234.github.io/)** · [Resume](https://kkn1234-1234.github.io/resume/Marla-Karthikeyan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/-marla-karthikeyan/)
 
